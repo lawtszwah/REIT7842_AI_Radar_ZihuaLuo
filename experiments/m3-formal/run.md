@@ -29,7 +29,7 @@
 | `runs/cpu_arms/results.json`, `runs/cpu_arms.log` | `prdbench run --tuned … --detectors ca_cfar os_cfar go_cfar feat_gbdt` |
 | `tune/<key>_root0.{json,log}` | the five tuning records the runs read |
 | `figures/` | `prdbench report` over both results files: four figures, `summary.json`, `summary.md` |
-| `SHA256SUMS` | checksums of `runs/` and `tune/`; run `shasum -a 256 -c SHA256SUMS` here |
+| `SHA256SUMS` | checksums of `runs/`, `tune/` and `figures/`; run `shasum -a 256 -c SHA256SUMS` here |
 
 The runs read the tuning records from `results/m3/tune/` and recorded that path with each
 file's SHA-256 under `run.tuned`. The files in `tune/` are the same bytes, as `SHA256SUMS`
